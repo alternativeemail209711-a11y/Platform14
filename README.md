@@ -1,13 +1,50 @@
-# CRAFT platform (compact deploy build of UPDATE_321)
+# CRAFT platform (compact deploy build of UPDATE_334)
 
-Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
+Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 96 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
 ## Deploy (Render)
 1. Upload these files to GitHub (replace the previous files).
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
-3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
+3. First start prints `[launcher] unpacked 673 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...`, `[LUDO] Mounted at /ludo` and 61 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 321
+## What's new in 333
+- **RANK IT:** the default time for each round is now 20 seconds (was 60). Nothing else changed; the host can still set any time in Settings. See CHANGES_UPDATE_333.md.
+
+## Earlier: What's new in 332
+- **SPOT THE DIFFERENCE (`/spotdifference/`)** (from platform 11): only this game was brought over. Two rows of numbered emojis (row A and row B) look the same, but exactly ONE position is different - viewers type its number. The first three viewers with the right number score (editable); two hints (the half, then the row). Easy uses 8 very different emojis per row, Medium 12 and Hard 16 look-alikes; Settings change the row length (4-20) and how alike the emojis are. See CHANGES_UPDATE_332.md.
+
+## Earlier: What's new in 331
+- **NORTH TO SOUTH (`/northsouth/`)** (from platform 11): only this game was brought over. Four world cities appear with letters A-D - viewers type the letters in order, from the most NORTHERN to the most SOUTHERN or from WEST to EAST (e.g. CADB). The first three viewers with the right order score (editable); one hint names the first city. Easy / Medium / Hard set how close the cities may be, Settings choose North<->South, West<->East or both, and 3-6 cities. See CHANGES_UPDATE_331.md.
+
+## Earlier: What's new in 330
+- **QUICK ESTIMATE (`/quickestimate/`)** (from platform 11): only this game was brought over. A big sum appears (427 x 32, 35% of 558, 1914 + 2971 + 2368, 4,051 / 71) - viewers type an estimate and the CLOSEST ones win when the timer ends (closest 5 points, second 3, third 2, anyone within 10 % 1, +1 for the exact answer - all editable). Easy / Medium / Hard, and the kinds of sum can be switched on or off. See CHANGES_UPDATE_330.md.
+
+## Earlier: What's new in 329
+- **HOW FAR? (`/howfar/`)** (from platform 11): only this game was brought over. Two cities appear - viewers type the straight-line distance in kilometres and the CLOSEST guesses win when the timer ends (closest 5 points, second 3, third 2, anyone within 10 % 1, +1 for the exact distance - all editable). 157 big cities, Easy / Medium / Hard or Short / Medium / Long distances. See CHANGES_UPDATE_329.md.
+
+## Earlier: What's new in 328
+- **PEEKABOO (`/peekaboo/`)** (from platform 11): only this game was brought over. A picture hides behind a grid of tiles that open one by one - viewers type what they see, the first right viewer wins and the fewer tiles are open the more points (5 down to 1, editable). 229 pictures in 5 categories. See CHANGES_UPDATE_328.md.
+
+## Earlier: What's new in 327
+- **WORD LADDER (`/wordladder/`)** (from platform 11): only this game was brought over. A start and an end word appear (COLD ➜ WARM) - viewers type the whole ladder in one message (COLD CORD CARD WARD WARM), changing one letter per step, every step a real word. The first three valid ladders score (editable); two hints; Easy / Medium / Hard set the ladder length. See CHANGES_UPDATE_327.md.
+
+## Earlier: What's new in 326
+- **ANIMAL GROUPS (`/animalgroups/`)** (from platform 11): only this game was brought over. An animal appears (for example LIONS) with 3 / 4 / 5 group names (Easy / Medium / Hard) - viewers type the letter of the right one (a pride, a murder, a parliament ...). Each viewer's first answer is final; when the timer ends the first right answer earns 5 points and every other right answer 1 (both editable). 31 animals. See CHANGES_UPDATE_326.md.
+
+## Earlier: What's new in 325
+- **YEAR GUESS (`/yearguess/`)** (from platform 11): only this game was brought over. A historic event appears, viewers type the year they think it happened, and the CLOSEST guesses win when the timer ends (closest 5 points, second 3, third 2, anyone within 10 years 1, +1 for the exact year - all editable). 69 events, Easy / Medium / Hard by era. See CHANGES_UPDATE_325.md.
+
+## Earlier: What's new in 324
+- **LUDO LETTERS (`/ludo/`) is back** (taken from build 322, nothing else from 322): classic Ludo where you must unscramble a word to earn each dice throw. Solo (2-4 players) or Team 2 v 2, win with 2 or 4 goals, bots fill empty seats, switchable board rules, English / Bahasa Melayu / Bahasa Indonesia / mix. Details in `CHANGES_UPDATE_324.md`.
+- **IDIOM DECODER** (from platform 11): only this game was brought over. A saying appears, viewers type the letter of its real meaning (3 / 4 / 5 choices by difficulty), first answer is final; first right answer 5 points, every other right answer 1 point. See CHANGES_UPDATE_324.md.
+
+## Earlier: What's new in 323
+- **RANK IT and THIS OR THAT:** 48 topics and about 920 items instead of 6 topics and 136 items - geography, Malaysia (states, mountains, distance from KL), animals, trees, dinosaurs, planets and space, food calories, chillies, buildings, sports balls, stadiums, movies, video games, inventions, company ages, social apps and more. THIS OR THAT now asks both ways (BIGGER / SMALLER, MORE / FEWER, FASTER / SLOWER ...), RANK IT names what to sort by for each topic, the Topic setting can pick one topic, a whole group (e.g. Malaysia) or everything, and the same pair or ranking does not repeat for about 60 rounds. Nothing else changed. See CHANGES_UPDATE_323.md.
+
+## Earlier: What's new in 322
+- **RANK IT and THIS OR THAT** (from platform 11): only these two games were brought over - nothing else from platform 11, and no existing game was changed. RANK IT: rank 3-6 items from the biggest to the smallest (type the letters, e.g. BDAC). THIS OR THAT: two things and a question, type A or B, first answer is final. Both are on HOME, in Autopilot, have the usual Settings and run in Live / Test / Offline mode. See CHANGES_UPDATE_322.md.
+
+## Earlier: What's new in 321
 - **TOWNDLE:** the round's own answer is always recognised - the exact correct place name now wins even when the normal place lookup could not reach it (two places with the same name, everyday-word names, names ending in City / Island). Exact names that failed before: about 100 of 2,522. See CHANGES_UPDATE_321.md.
 
 ## Earlier: What's new in 320
@@ -436,7 +473,3 @@ Details: `CHANGES_UPDATE_179.md` and `CHANGES_UPDATE_178.md` (in `app/` after th
 - HANGMAN: the answer tiles are twice as big and sit higher; a single word is always one row, a long answer of 2-3 words uses two rows. Details: `CHANGES_UPDATE_223.md` inside the app.
 - HANGMAN: the "Shortest / Longest answer (letters)" fields are removed; fixed rule instead: at least 5 letters, single word up to 20, 2-3 word answers may be longer and 1,280 new answers (9 new categories plus additions to existing ones) are added.
 - EMOJI DECODER: about 735 new puzzles (1,100+ in total) in 12 new categories (actors, singers, songs, TV, books, games, geography, science, brands, Malaysia, cartoons, history) and a fair category rotation (no category favoured, none twice in a row).
-
----
-## UPDATE 322 - eight new games
-Glass Bridge, Sea Battle, Odd Tile, Number Bomb, Liar Detective, Word Ladder, Maze Escape and Connect Four (chat vs bot) - see CHANGES_UPDATE_322.md. They are arcade-engine games like Simon Chat / Name It: Live, Test (bots) and Offline modes, Autopilot, records, Customize and Home cards all included.
